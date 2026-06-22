@@ -1,0 +1,12 @@
+[user]
+	name = SC Lee
+	email = scleefe01@gmail.com
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
+[core]
+	editor = vim
+	excludesfile = ~/.gitignore_global
+[fetch]
+	prune = true

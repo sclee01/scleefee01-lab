@@ -1,0 +1,11 @@
+# 머신 글로벌 기본 툴체인 버전 = 진실의 원천 (git 추적).
+# 프로젝트별 정확한 버전은 각 repo의 .mise.toml 이 덮어씀.
+# bootstrap.sh 가 이 파일을 ~/.config/mise/config.toml 로 심링크.
+[tools]
+go = "1.23"
+java = "temurin-21"
+rust = "1.83"
+
+[settings]
+# .mise.toml 자동 신뢰 (lab 안에서만 쓰는 머신이므로)
+experimental = true

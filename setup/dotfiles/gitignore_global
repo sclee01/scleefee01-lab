@@ -1,0 +1,10 @@
+.DS_Store
+*.swp
+*~
+.env
+.env.local
+*.pem
+.idea/
+.vscode/
+__pycache__/
+.mise.local.toml

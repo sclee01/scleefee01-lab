@@ -1,0 +1,19 @@
+# terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars.local
+override.tf
+override.tf.json
+.terraform.lock.hcl
+
+# editor / os
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# secrets
+*.pem
+.env

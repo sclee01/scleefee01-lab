@@ -7,6 +7,9 @@ resource "aws_instance" "lab" {
   key_name               = var.key_name
   iam_instance_profile   = var.iam_instance_profile
 
+  # 퍼블릭 서브넷(IGW)이라 public IP 명시적으로 할당 → 직접 SSH 가능
+  associate_public_ip_address = var.assign_public_ip
+
   root_block_device {
     volume_size           = var.root_volume_size
     volume_type           = "gp3"

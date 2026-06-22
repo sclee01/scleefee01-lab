@@ -46,3 +46,9 @@ variable "root_volume_size" {
   type        = number
   default     = 256
 }
+
+variable "assign_public_ip" {
+  description = "퍼블릭 IP 할당 (퍼블릭 서브넷 + 직접 SSH 용)"
+  type        = bool
+  default     = true
+}

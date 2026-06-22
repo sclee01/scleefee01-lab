@@ -14,6 +14,6 @@ output "public_ip" {
 }
 
 output "ssh_hint" {
-  description = "접속 힌트"
-  value       = "ssh -i ~/.ssh/${aws_instance.lab.key_name}.pem ec2-user@${aws_instance.lab.private_ip}  (또는 aws ssm start-session --target ${aws_instance.lab.id})"
+  description = "접속 힌트 (퍼블릭 IP 직접 SSH)"
+  value       = "ssh -i ~/.ssh/${aws_instance.lab.key_name}.pem ec2-user@${aws_instance.lab.public_ip}"
 }

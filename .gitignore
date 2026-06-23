@@ -6,7 +6,7 @@ crash.log
 *.tfvars.local
 override.tf
 override.tf.json
-.terraform.lock.hcl
+# .terraform.lock.hcl 은 provider 버전 고정용 → 커밋함 (재현성)
 
 # editor / os
 .DS_Store

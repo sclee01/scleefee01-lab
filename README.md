@@ -48,6 +48,6 @@ cd ~/scleefee01-lab
 
 ## 로드맵
 
-- [ ] **Day 1**: terraform으로 새 EC2 점화, lab 뼈대, GitHub push
+- [x] **Day 1–2**: lab 뼈대 + terraform으로 새 EC2 점화 + GitHub(`sclee01`) push (→ `log/day02.md`)
 - [ ] (Day 3쯤) terraform user_data + SSM deploy key로 **clone 자동화** (B안)
 - [ ] 기존 `scleefee01-infra/til.sh`(세션→TIL 요약) 이식
